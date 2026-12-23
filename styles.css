@@ -328,6 +328,20 @@ header{
 .rate-note p{font-size:15px;color:var(--teal-soft)}
 @media (max-width:860px){.rate-notes{grid-template-columns:1fr}}
 
+/* rates page booking & policies */
+.policies{background:var(--cream-card);border-top:1px solid var(--cream-line)}
+.policy-list{list-style:none;max-width:720px}
+.policy-list li{
+  position:relative;padding-left:26px;
+  color:var(--teal-soft);font-size:16px;
+}
+.policy-list li+li{margin-top:14px}
+.policy-list li::before{
+  content:"";position:absolute;left:2px;top:10px;
+  width:7px;height:7px;background:var(--copper);transform:rotate(45deg);
+}
+.policy-list strong{color:var(--teal);font-weight:600}
+
 /* ---------- where ---------- */
 .where .wrap{
   display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;
